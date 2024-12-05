@@ -4,7 +4,13 @@ This project has all the fundamental functions and frameworks for all the furthe
 ## Concepts
 ### CommunicationClient
 Communication Client is the common concept of a "Client". That is the overall of a client connect to a 
-server. 
+server. The client could use whatever protocol like TCP/UDP/Http/NamedPipes to connect to server. To create
+a client, we need 3 information:
+* clientName: Name of the client
+* address: Address of the server
+* connectionManager: the interface that will handle the connection connected.
+<br> public CommunicationClient(string clientName, String address, CommunicationConnectionManager connectionManager)
+
 # CSV
 # DataStructure
 # Encrypt
