@@ -11,12 +11,15 @@ a client, we need 3 information:
 * connectionManager: the interface that will handle the connection connected.
 <br> public CommunicationClient(string clientName, String address, CommunicationConnectionManager connectionManager)
 
+<br> Because we always use async method to connect to the server. The connect result is actually same as accept result
+in server. So we use the CommunicationConnectionManager to handle the connections for both client/server. 
+
 #### Base Class: TriumphEventQueue
 This is a Event Queue class, it will have a Event Queue. The following events process in the base class of CommunicationClient
-##### CommunicationClientConnectingEvent
-##### CommunicationClientConnectFailedEvent
-##### CommunicationIncomingConnectionEvent
-##### CommunicationDisconnectConnectionEvent
+* CommunicationClientConnectingEvent
+* CommunicationClientConnectFailedEvent
+* CommunicationIncomingConnectionEvent
+* CommunicationDisconnectConnectionEvent
 
 #### Start/Stop
 
