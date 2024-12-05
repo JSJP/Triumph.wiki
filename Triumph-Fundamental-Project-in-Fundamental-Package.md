@@ -46,7 +46,38 @@ This class will have at least 2 tasks after start.
 
 #### Start/Stop
 * StartServerTask, this will start the event queue of itself and call StartServer of connectionManager.
-* StopServerTask, it will stop the event queue itself and stop the connection manager.
+* StopServerTask, it will stop the event queue itself and stop the Connection Manager.
+
+### CommunicationConnectionManager
+This is the shared component between the client/server. This class is the base class for the connection manager.
+When Client have a success connect or Server has a success accept, it will pass the handle to the connection manager.
+The connection manager will use the CommunicationConnectionFactory instance passed in the constructor method to generate
+the whole communication framework.
+
+#### Base Class: TriumphEventQueue
+This is a Event Queue class, it will have a Event Queue. The following events process in the base class of CommunicationServer
+
+* CommunicationIncomingConnectionEvent
+<br> When a connection is established, this event will notify the connection manager to setup the communication framework.
+The subclass override this method 
+<br> public virtual CommunicationConnection IncomingConnection(CommunicationConnection connection)
+<br> to change the behavior of the event;
+
+* CommunicationDisconnectConnectionEvent
+<br> When a connection is disconnected, this event will be notified to the connection manager.
+<br> Override this method to do some extra work
+<br> public virtual bool DisconnectConnection(CommunicationConnection connection)
+
+#### Threads
+This class will have at least 2 tasks after start.
+* EventQueue Task, this is to handle the event from connection manager.
+* ConnectionManager Task(depends on the running mode of connection manager)
+
+#### Start/Stop
+* StartServer/StartClient, to start the Connection Manager for Server/Client. For Server, the task will listen to
+the address. For Client, it will use as target address to connect.
+* StopConnectionManager, it will stop the event queue itself and stop the connection manager.
+When Stop the connection manager, it will also stop all the connections managed by the connection manager.
 
 # CSV
 # DataStructure
