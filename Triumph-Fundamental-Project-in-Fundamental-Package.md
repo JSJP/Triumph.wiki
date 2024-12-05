@@ -39,6 +39,11 @@ This is a Event Queue class, it will have a Event Queue. The following events pr
 <br> when the server accept failed. This Event Queue will return false to stop the event queue task. The Event Queue Task is actually 
 returned when Start Server Task. That means, the app which monitors the CommunicationServer Task will be notified.
 
+#### Threads
+This class will have at least 2 tasks after start.
+* EventQueue Task, this is to handle the event from connection manager.
+* ConnectionManager Task(depends on the running mode of connection manager)
+
 #### Start/Stop
 * StartServerTask, this will start the event queue of itself and call StartServer of connectionManager.
 * StopServerTask, it will stop the event queue itself and stop the connection manager.
