@@ -11,6 +11,15 @@ a client, we need 3 information:
 * connectionManager: the interface that will handle the connection connected.
 <br> public CommunicationClient(string clientName, String address, CommunicationConnectionManager connectionManager)
 
+#### Base Class: TriumphEventQueue
+This is a Event Queue class, it will have a Event Queue. The following events process in the base class of CommunicationClient
+##### CommunicationClientConnectingEvent
+##### CommunicationClientConnectFailedEvent
+##### CommunicationIncomingConnectionEvent
+##### CommunicationDisconnectConnectionEvent
+
+#### Start/Stop
+
 # CSV
 # DataStructure
 # Encrypt
