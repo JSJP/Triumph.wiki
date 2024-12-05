@@ -30,6 +30,19 @@ This class will have at least 2 tasks after start.
 * StartCommunicationClient, this will start the event queue of itself and call StartClient of connectionManager.
 * StopCommunicationClient, it will stop the event queue itself and stop the connection manager.
 
+### CommunicationServer
+This is the server object. 
+
+#### Base Class: TriumphEventQueue
+This is a Event Queue class, it will have a Event Queue. The following events process in the base class of CommunicationServer
+* CommunicationConnectionManagerAcceptFailedEvent
+<br> when the server accept failed. This Event Queue will return false to stop the event queue task. The Event Queue Task is actually 
+returned when Start Server Task. That means, the app which monitors the CommunicationServer Task will be notified.
+
+#### Start/Stop
+* StartServerTask, this will start the event queue of itself and call StartServer of connectionManager.
+* StopServerTask, it will stop the event queue itself and stop the connection manager.
+
 # CSV
 # DataStructure
 # Encrypt
