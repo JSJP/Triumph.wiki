@@ -21,7 +21,14 @@ This is a Event Queue class, it will have a Event Queue. The following events pr
 * CommunicationIncomingConnectionEvent
 * CommunicationDisconnectConnectionEvent
 
+#### Threads
+This class will have at least 2 tasks after start.
+* EventQueue Task
+* ConnectionManager Task(depends on the running mode of connection manager)
+
 #### Start/Stop
+* StartCommunicationClient, this will start the event queue of itself and call StartClient of connectionManager.
+* StopCommunicationClient, it will stop the event queue itself and stop the connection manager.
 
 # CSV
 # DataStructure
