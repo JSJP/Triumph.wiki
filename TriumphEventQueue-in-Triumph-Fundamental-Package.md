@@ -18,4 +18,9 @@ This method is also virtual and the sub-class can override it and change it's be
 status of the Queue and start a new task to run the event process. The task will keep monitoring the queue and process the event until
 * The ProcessEvent method return false => FinishedSucceed
 * You called the GetCancellationTokenSource of the EventQueue and called cancel on the source. => FinishedCancelled
+* if you called StopTriumphEventQueue => FinishedCancelled
 * Any exception happened in the ProcessEvent method. => FinishedFailed
+
+# Start/Stop
+* StartTriumphEventQueue to Start the running queue
+* StopTriumphEventQueue/GetCancellationTokenSource=>token.Cancel to Stop the running queue
