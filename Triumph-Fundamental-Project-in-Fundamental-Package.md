@@ -17,10 +17,12 @@ in server. So we use the CommunicationConnectionManager to handle the connection
 #### Base Class: TriumphEventQueue
 This is a Event Queue class, it will have a Event Queue. The following events process in the base class of CommunicationClient
 * CommunicationClientConnectionStatusUpdate
-** Connecting
-** ChannelImpNull
-** InitFailed
-** ConnectFailed
+<blockquote>&nbsp;&nbsp;&nbsp;&nbsp;ChannelImpNull-UnitTest ClientConnectFailedTest_ImpNull</blockquote>
+<blockquote>&nbsp;&nbsp;&nbsp;&nbsp;InitFailed-UnitTest ClientConnectFailedTest_InitFailed</blockquote>
+<blockquote>&nbsp;&nbsp;&nbsp;&nbsp;Connecting</blockquote>
+<blockquote>&nbsp;&nbsp;&nbsp;&nbsp;ConnectTimeout</blockquote>
+<blockquote>&nbsp;&nbsp;&nbsp;&nbsp;ConnectFailed-UnitTest ClientConnectFailedTest_ConnectAsyncFailed</blockquote>
+
 * CommunicationDisconnectConnectionEvent
 * CommunicationClientConnectingEvent
 * CommunicationClientConnectFailedEvent
