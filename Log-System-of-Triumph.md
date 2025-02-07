@@ -1,0 +1,1 @@
+The Log System for Triumph is one of the fundamental components.
