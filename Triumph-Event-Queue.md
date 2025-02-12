@@ -1,0 +1,1 @@
+Triumph Event Queue is the base class for all Event Queue class. 
