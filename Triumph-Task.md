@@ -7,7 +7,6 @@ The cancellation of the token source and return the task. You need to wait for t
 You passed in have been stopped. It is the caller’s job to response to the cancellation request of the source.
 
 # Task Status
-<br>
 <br>NotStarted
 <br>Running
 <br>FinishedCancelled
