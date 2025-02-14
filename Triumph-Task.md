@@ -8,7 +8,11 @@ You passed in have been stopped. It is the caller’s job to response to the can
 
 # Task Status
 <br>
-![image](https://github.com/user-attachments/assets/cd80e9bb-b20a-4c6f-96f5-cc9654fefed4)
+<br>NotStarted
+<br>Running
+<br>FinishedCancelled
+<br>FinishedSucceed
+<br>FinishedFailed
 
 
 # Exception Process
