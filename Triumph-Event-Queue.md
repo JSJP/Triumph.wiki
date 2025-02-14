@@ -10,3 +10,5 @@ popup the event and process. It will then send the Task Started Signal to the ca
 
 Potential Issue here:
 If the Action somehow goes wrong, the event actually didn't start the event queue processor. Then the Caller could possible hang there forever.
+The solution here is the create a privileged event TriumphEventQueueControlEvent, which will first be processed by the TriumphEventQueue.
+The event will be processed and the caller will be notified for sure no matter how is the ProcessEvent implemented.
